@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:13:14+00:00",
+  "generated_at": "2026-12-04T11:37:00+00:00",
   "source": "TradingView Ideas \u2014 Trend Lines tag (US stocks)",
   "count": 13,
   "ideas": [
@@ -26,7 +26,7 @@
       "title": "AAPL Breaks Rising Trendline Is $328 Liquidity the Next Target?",
       "author": "XAUApex",
       "premium": true,
-      "likes": 26,
+      "likes": 28,
       "comments": 6,
       "is_sp500": false,
       "is_hot": true,
@@ -35,7 +35,7 @@
       "chart_url": "https://www.tradingview.com/chart/AAPL/ipftnuh2-AAPL-Breaks-Rising-Trendline-Is-328-Liquidity-the-Next-Target/",
       "image": "https://s3.tradingview.com/i/ipftnuh2_mid.webp",
       "created_at": "2026-12-02T05:08:46+00:00",
-      "score": 43
+      "score": 45
     },
     {
       "ticker": "MU",
@@ -43,7 +43,7 @@
       "title": "MU Stock: Bullish Recovery Toward $880 Resistance",
       "author": "XAUApex",
       "premium": true,
-      "likes": 23,
+      "likes": 24,
       "comments": 3,
       "is_sp500": false,
       "is_hot": true,
@@ -52,7 +52,7 @@
       "chart_url": "https://www.tradingview.com/chart/MU/v4P81o3i-MU-Stock-Bullish-Recovery-Toward-880-Resistance/",
       "image": "https://s3.tradingview.com/v/v4P81o3i_mid.webp",
       "created_at": "2026-12-02T05:28:01+00:00",
-      "score": 34
+      "score": 35
     },
     {
       "ticker": "NFLX",
@@ -77,7 +77,7 @@
       "title": "PLTR | Two Flip Zones, One Pool Above",
       "author": "BigBeluga",
       "premium": true,
-      "likes": 11,
+      "likes": 14,
       "comments": 1,
       "is_sp500": false,
       "is_hot": true,
@@ -86,24 +86,58 @@
       "chart_url": "https://www.tradingview.com/chart/PLTR/LEvzCxes-PLTR-Two-Flip-Zones-One-Pool-Above/",
       "image": "https://s3.tradingview.com/l/LEvzCxes_mid.webp",
       "created_at": "2026-12-02T20:24:17+00:00",
-      "score": 18
+      "score": 21
     },
     {
-      "ticker": "TSLA",
+      "ticker": "SPCX",
       "exchange": "NASDAQ",
-      "title": "Tesla breaks $410.00 resistance",
+      "title": "SPACEX 139$ Falling wedge breakout incoming?",
+      "author": "jazzioman",
+      "premium": true,
+      "likes": 1,
+      "comments": 2,
+      "is_sp500": false,
+      "is_hot": true,
+      "editors_pick": false,
+      "summary": "NASDAQ:SPCX  is currently approaching a major decision point on the daily timeframe, testing both its descending resistance and 50ema moving average (yellow lin",
+      "chart_url": "https://www.tradingview.com/chart/SPCX/FjLZ9vB0-SPACEX-139-Falling-wedge-breakout-incoming/",
+      "image": "https://s3.tradingview.com/f/FjLZ9vB0_mid.webp",
+      "created_at": "2026-12-04T01:48:38+00:00",
+      "score": 10
+    },
+    {
+      "ticker": "AAPL",
+      "exchange": "NASDAQ",
+      "title": "Apple reverses from $360.00 double top",
       "author": "FxPro",
       "premium": true,
-      "likes": 5,
+      "likes": 4,
       "comments": 0,
       "is_sp500": false,
       "is_hot": true,
       "editors_pick": false,
-      "summary": "Tesla broke resistance zone \u2013 Likely to rise to resistance level 432.50  Tesla recently broke the resistance zone between the resistance level 410.00, which rev",
-      "chart_url": "https://www.tradingview.com/chart/TSLA/bkr5dzKs-Tesla-breaks-410-00-resistance/",
-      "image": "https://s3.tradingview.com/b/bkr5dzKs_mid.webp",
-      "created_at": "2026-12-01T22:07:56+00:00",
-      "score": 10
+      "summary": "\u2013 Apple reversed from resistance zone \u2013 Likely to fall to support level 338.50  Apple recently reversed down from the resistance zone between the round resistan",
+      "chart_url": "https://www.tradingview.com/chart/AAPL/LFR3OrYn-Apple-reverses-from-360-00-double-top/",
+      "image": "https://s3.tradingview.com/l/LFR3OrYn_mid.webp",
+      "created_at": "2026-12-03T21:33:48+00:00",
+      "score": 9
+    },
+    {
+      "ticker": "OKTA",
+      "exchange": "NASDAQ",
+      "title": "Im Calling $140 Target while everyone else is bullish",
+      "author": "ToniEvanu",
+      "premium": true,
+      "likes": 0,
+      "comments": 2,
+      "is_sp500": false,
+      "is_hot": true,
+      "editors_pick": false,
+      "summary": "OKTA: Why I Believe $140 Is the Downside Target  **NASDAQ: OKTA | Daily Timeframe | Bearish Outlook**  Despite the recent aggressive move to the upside, I remai",
+      "chart_url": "https://www.tradingview.com/chart/OKTA/sOQ3Tz3c-Im-Calling-140-Target-while-everyone-else-is-bullish/",
+      "image": "https://s3.tradingview.com/s/sOQ3Tz3c_mid.webp",
+      "created_at": "2026-12-03T23:46:58+00:00",
+      "score": 9
     },
     {
       "ticker": "RDW",
@@ -140,57 +174,6 @@
       "score": 7
     },
     {
-      "ticker": "MU",
-      "exchange": "NASDAQ",
-      "title": "Micron Technologies $MU --- Triangular logic!",
-      "author": "AnabaticVector",
-      "premium": true,
-      "likes": 0,
-      "comments": 1,
-      "is_sp500": false,
-      "is_hot": true,
-      "editors_pick": false,
-      "summary": "Quite an interesting setup developing here.  Micron has recovered nearly 34% from its recent low but is still some 42% off its peak. The longer-term ascending s",
-      "chart_url": "https://www.tradingview.com/chart/MU/bXoGTEnw-Micron-Technologies-MU-Triangular-logic/",
-      "image": "https://s3.tradingview.com/b/bXoGTEnw_mid.webp",
-      "created_at": "2026-12-02T20:43:17+00:00",
-      "score": 7
-    },
-    {
-      "ticker": "SMCI",
-      "exchange": "NASDAQ",
-      "title": "SMCI 26$ Weekly Triangle -Potential Bullish recovery up to $80's",
-      "author": "jazzioman",
-      "premium": true,
-      "likes": 2,
-      "comments": 0,
-      "is_sp500": false,
-      "is_hot": true,
-      "editors_pick": false,
-      "summary": "NASDAQ:SMCI  Super Micro Computer is showing an interesting recovery setup after correcting approximately 79% from its all-time high.  Bullish signals:  Massive",
-      "chart_url": "https://www.tradingview.com/chart/SMCI/DHCLdiZm-SMCI-26-Weekly-Triangle-Potential-Bullish-recovery-up-to-80-s/",
-      "image": "https://s3.tradingview.com/d/DHCLdiZm_mid.webp",
-      "created_at": "2026-12-02T19:58:42+00:00",
-      "score": 7
-    },
-    {
-      "ticker": "AAPL",
-      "exchange": "NASDAQ",
-      "title": "Apple reverses from $360.00 double top",
-      "author": "FxPro",
-      "premium": true,
-      "likes": 1,
-      "comments": 0,
-      "is_sp500": false,
-      "is_hot": true,
-      "editors_pick": false,
-      "summary": "\u2013 Apple reversed from resistance zone \u2013 Likely to fall to support level 338.50  Apple recently reversed down from the resistance zone between the round resistan",
-      "chart_url": "https://www.tradingview.com/chart/AAPL/LFR3OrYn-Apple-reverses-from-360-00-double-top/",
-      "image": "https://s3.tradingview.com/l/LFR3OrYn_mid.webp",
-      "created_at": "2026-12-03T21:33:48+00:00",
-      "score": 6
-    },
-    {
       "ticker": "MRVL",
       "exchange": "NASDAQ",
       "title": "MRVL: Can Buyers Break the Downtrend Near $164?",
@@ -213,7 +196,7 @@
       "title": "Anthropic Tests $115 Resistance After Strong Recovery",
       "author": "thetradeguru_fx",
       "premium": false,
-      "likes": 2,
+      "likes": 3,
       "comments": 1,
       "is_sp500": false,
       "is_hot": true,
@@ -222,7 +205,24 @@
       "chart_url": "https://www.tradingview.com/chart/ANT/3jhqNczG-Anthropic-Tests-115-Resistance-After-Strong-Recovery/",
       "image": "https://s3.tradingview.com/3/3jhqNczG_mid.webp",
       "created_at": "2026-12-03T04:51:08+00:00",
-      "score": 4
+      "score": 5
+    },
+    {
+      "ticker": "INOD",
+      "exchange": "NASDAQ",
+      "title": "140 for next move up",
+      "author": "WSMS199",
+      "premium": false,
+      "likes": 3,
+      "comments": 0,
+      "is_sp500": false,
+      "is_hot": true,
+      "editors_pick": false,
+      "summary": "Haven\u2019t posted charts in a while no premium can't add trend lines but this one is pretty obvious for anyone looking. Fundamentals haven\u2019t changed. Last leg up I",
+      "chart_url": "https://www.tradingview.com/chart/INOD/QUexiEar-140-for-next-move-up/",
+      "image": "https://s3.tradingview.com/q/QUexiEar_mid.webp",
+      "created_at": "2026-12-02T19:02:29+00:00",
+      "score": 3
     }
   ]
 }
