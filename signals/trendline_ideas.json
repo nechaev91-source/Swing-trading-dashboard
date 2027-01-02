@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T03:54:01+00:00",
+  "generated_at": "2027-01-02T03:35:36+00:00",
   "source": "TradingView Ideas \u2014 Trend Lines tag (US stocks)",
-  "count": 12,
+  "count": 9,
   "ideas": [
     {
       "ticker": "NVDA",
@@ -9,7 +9,7 @@
       "title": "Nvidia - The best Christmas gift ever!",
       "author": "TheTraderPhil",
       "premium": true,
-      "likes": 52,
+      "likes": 54,
       "comments": 27,
       "is_sp500": false,
       "is_hot": true,
@@ -18,41 +18,7 @@
       "chart_url": "https://www.tradingview.com/chart/NVDA/oiRZ0tUN-Nvidia-The-best-Christmas-gift-ever/",
       "image": "https://s3.tradingview.com/o/oiRZ0tUN_mid.webp",
       "created_at": "2026-12-24T22:06:32+00:00",
-      "score": 111
-    },
-    {
-      "ticker": "NFLX",
-      "exchange": "NASDAQ",
-      "title": "Netflix - This chart is finally turning bullish!",
-      "author": "TheTraderPhil",
-      "premium": true,
-      "likes": 39,
-      "comments": 14,
-      "is_sp500": false,
-      "is_hot": true,
-      "editors_pick": false,
-      "summary": "\ud83c\udfa5Netflix ( NASDAQ:NFLX ) is about to create the bottom:      \ud83d\udd0eAnalysis summary:   Looking at recent price action on Netflix, this stock has been correcting over",
-      "chart_url": "https://www.tradingview.com/chart/NFLX/cfErCFWm-Netflix-This-chart-is-finally-turning-bullish/",
-      "image": "https://s3.tradingview.com/c/cfErCFWm_mid.webp",
-      "created_at": "2026-12-22T20:33:09+00:00",
-      "score": 72
-    },
-    {
-      "ticker": "NVDA",
-      "exchange": "NASDAQ",
-      "title": "NVIDIA has Bottomed and Signals a Massive Buy to $1000.",
-      "author": "TradingShot",
-      "premium": true,
-      "likes": 42,
-      "comments": 7,
-      "is_sp500": false,
-      "is_hot": true,
-      "editors_pick": false,
-      "summary": "A little over 1.5 month ago (November 13, see chart below), we identified a potential long-term Buy Entry for NVIDIA Corporation (NVDA) at $130, expecting a 1W ",
-      "chart_url": "https://www.tradingview.com/chart/NVDA/LQX2NhUk-NVIDIA-has-Bottomed-and-Signals-a-Massive-Buy-to-1000/",
-      "image": "https://s3.tradingview.com/l/LQX2NhUk_mid.webp",
-      "created_at": "2026-12-30T20:43:20+00:00",
-      "score": 61
+      "score": 113
     },
     {
       "ticker": "RGTI",
@@ -89,21 +55,21 @@
       "score": 9
     },
     {
-      "ticker": "SPCX",
+      "ticker": "AAPL",
       "exchange": "NASDAQ",
-      "title": "SPCX: Will Support Hold or Are Sellers Taking Control?",
-      "author": "asiftahsin",
+      "title": "AAPL 2027 Outlook: The Trendline Break Has My Attention.",
+      "author": "Yusuftsauri",
       "premium": true,
-      "likes": 2,
-      "comments": 1,
+      "likes": 3,
+      "comments": 0,
       "is_sp500": false,
       "is_hot": true,
       "editors_pick": false,
-      "summary": "SPCX is trading around $149.52 on the daily chart, following a rejection from the $160.48\u2013$160.68 resistance zone.  Despite the recent recovery, the market is s",
-      "chart_url": "https://www.tradingview.com/chart/SPCX/jcFaQWjC-SPCX-Will-Support-Hold-or-Are-Sellers-Taking-Control/",
-      "image": "https://s3.tradingview.com/j/jcFaQWjC_mid.webp",
-      "created_at": "2026-12-30T16:28:20+00:00",
-      "score": 9
+      "summary": "2026 taught me that trading stocks is not just about finding a good company. Timing, patience and risk management matter just as much.  My stock trading journey",
+      "chart_url": "https://www.tradingview.com/chart/AAPL/Dp6GspLf-AAPL-2027-Outlook-The-Trendline-Break-Has-My-Attention/",
+      "image": "https://s3.tradingview.com/d/Dp6GspLf_mid.webp",
+      "created_at": "2026-12-31T20:16:45+00:00",
+      "score": 8
     },
     {
       "ticker": "NVDA",
@@ -111,7 +77,7 @@
       "title": "NVDA - The Trendline That Changed Everything",
       "author": "EmpressBTC",
       "premium": true,
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "is_sp500": false,
       "is_hot": true,
@@ -120,7 +86,24 @@
       "chart_url": "https://www.tradingview.com/chart/NVDA/PXivQvLm-NVDA-The-Trendline-That-Changed-Everything/",
       "image": "https://s3.tradingview.com/p/PXivQvLm_mid.webp",
       "created_at": "2026-12-31T14:52:13+00:00",
-      "score": 6
+      "score": 7
+    },
+    {
+      "ticker": "NVDA",
+      "exchange": "NASDAQ",
+      "title": "NVDA Daily: My 2026 Rule Kept Me Out Of This Drop,",
+      "author": "CryptoCT01",
+      "premium": true,
+      "likes": 2,
+      "comments": 0,
+      "is_sp500": false,
+      "is_hot": true,
+      "editors_pick": false,
+      "summary": "NVDA is closing 2026 around 134, still inside the descending channel that has capped every rally since October. NVIDIA reached 243.37 in October, fell to 118.25",
+      "chart_url": "https://www.tradingview.com/chart/NVDA/ZVrvJHnE-NVDA-Daily-My-2026-Rule-Kept-Me-Out-Of-This-Drop/",
+      "image": "https://s3.tradingview.com/z/ZVrvJHnE_mid.webp",
+      "created_at": "2026-12-31T19:57:05+00:00",
+      "score": 7
     },
     {
       "ticker": "SPCX",
@@ -137,23 +120,6 @@
       "chart_url": "https://www.tradingview.com/chart/SPCX/5XtCf1uA-SPCX-Is-the-Next-Bullish-Leg-Waiting-at-This-Order-Block/",
       "image": "https://s3.tradingview.com/5/5XtCf1uA_mid.webp",
       "created_at": "2026-12-31T13:40:05+00:00",
-      "score": 6
-    },
-    {
-      "ticker": "NVDA",
-      "exchange": "NASDAQ",
-      "title": "NVDA Daily: My 2026 Rule Kept Me Out Of This Drop,",
-      "author": "CryptoCT01",
-      "premium": true,
-      "likes": 1,
-      "comments": 0,
-      "is_sp500": false,
-      "is_hot": true,
-      "editors_pick": false,
-      "summary": "NVDA is closing 2026 around 134, still inside the descending channel that has capped every rally since October. NVIDIA reached 243.37 in October, fell to 118.25",
-      "chart_url": "https://www.tradingview.com/chart/NVDA/ZVrvJHnE-NVDA-Daily-My-2026-Rule-Kept-Me-Out-Of-This-Drop/",
-      "image": "https://s3.tradingview.com/z/ZVrvJHnE_mid.webp",
-      "created_at": "2026-12-31T19:57:05+00:00",
       "score": 6
     },
     {
@@ -174,29 +140,12 @@
       "score": 2
     },
     {
-      "ticker": "KO",
-      "exchange": "NYSE",
-      "title": "KO near channel resistance | Year-end ANT and MU recap",
-      "author": "hakimalamin123",
-      "premium": false,
-      "likes": 1,
-      "comments": 0,
-      "is_sp500": false,
-      "is_hot": true,
-      "editors_pick": false,
-      "summary": "December 29, 2026 | NYSE:KO | Daily chart | Market recap  Even from the beach, the market can humble you. I took a loss trading ANT today when the 4-hour bull f",
-      "chart_url": "https://www.tradingview.com/chart/KO/5CuTOXs2-KO-near-channel-resistance-Year-end-ANT-and-MU-recap/",
-      "image": "https://s3.tradingview.com/5/5CuTOXs2_mid.webp",
-      "created_at": "2026-12-30T01:31:29+00:00",
-      "score": 1
-    },
-    {
       "ticker": "CVX",
       "exchange": "NYSE",
       "title": "Chevron climbs toward $218.50 as oil rises",
       "author": "FxPro",
       "premium": false,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
       "is_sp500": false,
       "is_hot": true,
@@ -205,7 +154,7 @@
       "chart_url": "https://www.tradingview.com/chart/CVX/2KLVASZo-Chevron-climbs-toward-218-50-as-oil-rises/",
       "image": "https://s3.tradingview.com/2/2KLVASZo_mid.webp",
       "created_at": "2026-12-30T20:34:22+00:00",
-      "score": 0
+      "score": 1
     }
   ]
 }
